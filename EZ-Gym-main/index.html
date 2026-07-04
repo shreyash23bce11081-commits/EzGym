@@ -1,0 +1,579 @@
+<!DOCTYPE html><html lang="en"><head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="css/remixicon.css" rel="stylesheet">
+            <link rel="stylesheet" href="css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <title>EZ Gym</title>
+        <style>
+          .gym{
+            font-size: 15px;
+          }
+        </style>
+    </head>
+    <body>
+
+<!--
+      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-container">
+    <h1>Login</h1>
+    <form action="login.php" method="POST">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      <button type="submit" class="login-button">Login</button>
+      <p class="signup-link">Don't have an account? <a href="signup.html">Sign up here</a>.</p>
+    </form>
+  </div>
+</body>
+</html>
+-->
+        
+        <nav>
+        <div class="nav__bar">
+            <div class="nav__header">
+                <div class="nav__logo">
+                <a href="#"><img src="images/logo.png" alt="logo"></a>
+                </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+            </div>
+           <ul class="nav__links" id="nav-links">
+           <li><a href="#home">HOME</a></li>
+           <li><a href="#about">ABOUT</a></li>
+           <li><a href="#trainer">TRAINER</a></li>
+           <li><a href="#Exercise_category">EXERCISES</a></li>
+           <li><a href="#client">CLIENT</a></li>
+           
+           
+           <li><a href="#contact">CONTACT</a></li>
+           <li><a href="#login">LOGIN</a></li>
+            </ul>
+        </div>
+        </nav>
+        <header class="header" id="header">
+            <div class="section__container header__container">
+                <div class="header__content">
+                    <h1>HARD WORK</h1>
+                    <h2>IS FOR EVERY SUCCESS</h2>
+                    <p>Start by taking inspirations, continue it to give inspirations</p>
+                    <div class="header__btn">
+                     </div>
+
+
+                </div>
+            </div>
+        </header>
+
+        
+
+        <section class="section__container about__container" id="about">
+            <div class="about__header">
+            <h2 class="section__header">ABOUT US</h2>
+            <p class="section__description">
+                Our mission is to inspire and support individuals in achieving their
+                health and wellness goals, regardless of their fitness level or
+                background. 
+            </p>
+            </div>
+            <div class="about__grid">
+            <div class="about__card">
+             <h4>WINNER COACHES</h4>
+             <p>
+                We pride ourselves on having a team of dedicated and experienced
+                coaches who are committed to helping you succeed.
+             </p>
+            </div>
+            <div class="about__card">
+                <h4>AFFORDABLE PRICE</h4>
+                <p>
+                    We believe that everyone should have access to high-quality fitness
+                    facilities without breaking the bank.
+                </p>
+               </div>
+               <div class="about__card">
+                <h4>MODERN EQUIPMENTS</h4>
+                <p>
+                    Stay ahead of the curve with our state-of-the-art equipment designed
+                    to elevate your workout experience.
+                </p>
+               </div>
+            </div>
+        </section>
+
+        <section class="session">
+            <div class="session__card">
+                <h4>BODY BUILDING</h4>
+                <p>
+                  Sculpt your physique and build muscle mass with our specialized
+                  bodybuilding programs at EZ Gym.
+                </p>
+               
+              </div>
+              <div class="session__card">
+                <h4>CARDIO</h4>
+                <p>
+                  Elevate your heart rate and boost your endurance with our dynamic
+                  cardio workouts at EZ Gym.
+                </p>
+                             </div>
+              <div class="session__card">
+                <h4>FITNESS</h4>
+                <p>
+                  Embrace a holistic approach to fitness with our comprehensive fitness
+                  programs at EZ Gym.
+                </p>
+               </div>
+              <div class="session__card">
+                <h4>CROSSFIT</h4>
+                <p>
+                  Experience the ultimate full-body workout with our intense CrossFit
+                  classes at EZ Gym.
+                </p>
+                
+              </div>
+        </section>
+<section class="section__container trainer__container" id="trainer">
+    <h2 class="section__header">MEET OUR TRAINERS</h2>
+	<div class="trainer__card">
+
+    <div class="trainer__slider">
+        <!-- Trainer 1 -->
+        <div class="trainer__card">
+            <div class="trainer__media">
+                <img src="images/trainer-1.jpg" alt="trainer" class="trainer__image">
+                <video class="trainer__video" muted loop>
+                    <source src="videos/trainer-1.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h4>Srijan verma</h4>
+            <p>Body Builder Coach</p>
+            <div class="trainer__socials">
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+        </div>
+        <!-- Trainer 2 -->
+        <div class="trainer__card">
+            <div class="trainer__media">
+                <img src="images/trainer-2.jpg" alt="trainer" class="trainer__image">
+                <video class="trainer__video" muted loop>
+                    <source src="videos/trainer-2.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h4>Sara</h4>
+            <p>Cardio Coach</p>
+            <div class="trainer__socials">
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+        </div>
+        <!-- Trainer 3 -->
+        <div class="trainer__card">
+            <div class="trainer__media">
+                <img src="images/trainer-3.jpg" alt="trainer" class="trainer__image">
+                <video class="trainer__video" muted loop>
+                    <source src="C:\Users\aksha\Downloads\vid.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h4>Abhishek</h4>
+            <p>Fitness Coach</p>
+            <div class="trainer__socials">
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+        </div>
+        <!-- Trainer 4 -->
+        <div class="trainer__card">
+            <div class="trainer__media">
+                <img src="images/trainer-4.jpg" alt="trainer" class="trainer__image">
+                <video class="trainer__video" muted loop>
+                    <source src="videos/trainer-4.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h4>SOFIA </h4>
+            <p>Crossfit Coach</p>
+            <div class="trainer__socials">
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+        </div>
+    
+</div>
+</div>
+
+ <section class="section__container trainer__container" id="Exercise_category">
+<div class="exercise__card">
+
+  <div class="exercise__slider">
+
+
+  <h2 class="text-3xl font-bold mb-6 text-center">Exercise Categories</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- Category Buttons -->
+      <button onclick="showExercises('abs')" class="exercise-category p-14 rounded-lg shadow-lg hover:shadow-2xl transition-all text-left bg-red-500 hover:bg-red-600 m-8">
+          <h3 class="text-2xl font-semibold text-white">Abs <i class="bi bi-arrow-right"></i></h3> <a class="gym" href="https://www.youtube.com/watch?v=EPXbWEFQ008&pp=ygULYWJzIHdvcmtvdXQ%3D">Click here for tutorial</a>
+          <img src="https://media.tenor.com/al5TfkZTwjIAAAAM/workout-abs.gif" height="200px" alt="abs exercise"
+          <p class="text-lg text-white">Core strengthening exercises</p>
+      </button>
+      <button onclick="showExercises('chest')" class="exercise-category p-14 rounded-lg shadow-lg hover:shadow-2xl transition-all text-left bg-red-500 hover:bg-red-600 m-8">
+          <h3 class="text-2xl font-semibold text-white">Chest <i class="bi bi-arrow-right"></i></h3> <a class="gym" href="https://www.youtube.com/watch?v=NK4_wsNCC2c&pp=ygUbY2hlc3Qgd29ya291dCBzYWtldCBnb2toYWxl">Click here for tutorial</a>
+          <img src="https://cdn.vectorstock.com/i/500p/91/94/chest-building-exercises-and-muscle-vector-26129194.jpg" height="200px" alt="chest-building-exercises">
+          <p class="text-lg text-white">Upper body power exercises</p>
+      </button>
+      <button onclick="showExercises('arms')" class="exercise-category p-14 rounded-lg shadow-lg hover:shadow-2xl transition-all text-left bg-red-500 hover:bg-red-600 m-8">
+          <h3 class="text-2xl font-semibold text-white">Arms <i class="bi bi-arrow-right"></i></h3> <a class="gym" href="https://www.youtube.com/watch?v=W2GHkoGbUp8&pp=ygUaYXJtcyB3b3Jrb3V0IHNha2V0IGdva2hhbGU%3D">Click here for tutorial</a>
+          <img src="https://www.trainheroic.com/wp-content/uploads/2023/01/AdobeStock_186644984-TH-jpg.webp" alt="bicep" height="200px">
+          <p class="text-lg text-white">Biceps and triceps workouts</p>
+      </button>
+      <button onclick="showExercises('back')" class="exercise-category p-14 rounded-lg shadow-lg hover:shadow-2xl transition-all text-left bg-red-500 hover:bg-red-600 m-8">
+          <h3 class="text-2xl font-semibold text-white">Back <i class="bi bi-arrow-right"></i></h3> <a class="gym" href="https://www.youtube.com/watch?v=hVizUR70M0s&pp=ygUZYmFja3dvcmtvdXQgc2FrZXQgZ29raGFsZQ%3D%3D">Click here for tutorial</a>
+          <img src="https://media1.tenor.com/m/AYJ_bNXDvoUAAAAC/workout-muscles.gif" height="200px"
+          <p class="text-lg text-white">Back strengthening exercises</p>
+      </button>
+      <button onclick="showExercises('legs')" class="exercise-category p-14 rounded-lg shadow-lg hover:shadow-2xl transition-all text-left bg-red-500 hover:bg-red-600 m-8">
+          <h3 class="text-2xl font-semibold text-white">Legs <i class="bi bi-arrow-right"></i></h3> <a class="gym" href="https://www.youtube.com/watch?v=TwMptdKRspI&pp=ygULbGVnIHdvcmtvdXQ%3D">Click here for tutorial</a>
+          <img src="https://media.tenor.com/vHjvJu8LSA0AAAAM/suit-case-rev-lunge.gif" height="200px" alt="legs exercise"
+          <p class="text-lg text-white">Lower body workouts</p>
+      </button>
+  </div>
+</section>
+
+
+
+<!-- Exercise Display Section -->
+<section id="exercise-section" class="container mx-auto p-6 hidden">
+  <div id="exercise-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+</section>
+
+<script>
+  // Ensure this script is inside your <script> block or linked JS file
+  const exercises = {
+      abs: [
+          { name: "Crunches", description: "Lie on your back, knees bent. Lift shoulders off the ground. Hold for 1 second, then lower.", difficulty: "Beginner", equipment: "None" },
+          { name: "Plank", description: "Hold a push-up position on your forearms. Keep body straight. Hold for 30-60 seconds.", difficulty: "Intermediate", equipment: "None" },
+          { name: "Russian Twists", description: "Sit with knees bent, feet off ground. Twist torso side to side.", difficulty: "Intermediate", equipment: "Optional: Weight" },
+          { name: "Leg Raises", description: "Lie on back, legs straight. Lift legs to 90 degrees, lower slowly.", difficulty: "Advanced", equipment: "None" },
+          { name: "Mountain Climbers", description: "In plank position, alternate bringing knees to chest quickly.", difficulty: "Intermediate", equipment: "None" }
+      ],
+      chest: [
+          { name: "Push-Ups", description: "Start in plank, lower chest to ground, push back up.", difficulty: "Beginner", equipment: "None" },
+          { name: "Bench Press", description: "Lie on bench, press barbell up from chest.", difficulty: "Intermediate", equipment: "Bench, Barbell" },
+          { name: "Dumbbell Flyes", description: "Lie on bench, open arms wide with dumbbells, bring together.", difficulty: "Intermediate", equipment: "Bench, Dumbbells" },
+          { name: "Incline Press", description: "Bench press on an inclined bench.", difficulty: "Advanced", equipment: "Incline Bench, Weights" },
+          { name: "Diamond Push-Ups", description: "Push-ups with hands forming diamond shape.", difficulty: "Advanced", equipment: "None" }
+      ],
+      arms: [
+          { name: "Bicep Curls", description: "Stand with dumbbells, curl up towards shoulders.", difficulty: "Beginner", equipment: "Dumbbells" },
+          { name: "Tricep Dips", description: "Use bench/chair, lower body with arms.", difficulty: "Intermediate", equipment: "Bench" },
+          { name: "Hammer Curls", description: "Bicep curls with palms facing each other.", difficulty: "Beginner", equipment: "Dumbbells" },
+          { name: "Skull Crushers", description: "Lie down, lower weight to forehead, extend arms.", difficulty: "Advanced", equipment: "Barbell/Dumbbells" },
+          { name: "Chin-Ups", description: "Hang from bar with palms facing you, pull up.", difficulty: "Advanced", equipment: "Pull-up Bar" }
+      ],
+      back: [
+          { name: "Pull-Ups", description: "Hang from bar, pull body up until chin over bar.", difficulty: "Advanced", equipment: "Pull-up Bar" },
+          { name: "Rows", description: "Bend over, pull weight to chest.", difficulty: "Intermediate", equipment: "Dumbbells/Barbell" },
+          { name: "Lat Pulldowns", description: "Pull bar down to chest while seated.", difficulty: "Beginner", equipment: "Cable Machine" },
+          { name: "Deadlifts", description: "Lift barbell from ground with straight back.", difficulty: "Advanced", equipment: "Barbell" },
+          { name: "Superman Holds", description: "Lie face down, lift arms and legs.", difficulty: "Beginner", equipment: "None" }
+      ],
+      legs: [
+          { name: "Squats", description: "Stand feet shoulder-width, lower body, keep back straight.", difficulty: "Beginner", equipment: "None/Barbell" },
+          { name: "Lunges", description: "Step forward, lower back knee to ground.", difficulty: "Beginner", equipment: "None/Dumbbells" },
+          { name: "Leg Press", description: "Push weight away with legs while seated.", difficulty: "Intermediate", equipment: "Leg Press Machine" },
+          { name: "Calf Raises", description: "Stand on edge, raise heels up and down.", difficulty: "Beginner", equipment: "None" },
+          { name: "Romanian Deadlifts", description: "Bend at hips, lower weight along legs.", difficulty: "Advanced", equipment: "Barbell" }
+      ]
+  };
+
+  function showExercises(category) {
+      const container = document.getElementById('exercise-container');
+      container.innerHTML = ''; // Clear previous exercises
+      document.getElementById('exercise-section').classList.remove('hidden');
+
+      exercises[category].forEach(exercise => {
+          const card = document.createElement('div');
+          card.className = 'bg-white p-6 rounded-lg shadow-lg exercise-animation';
+          card.innerHTML = `
+              <h3 class="text-xl font-bold mb-2">${exercise.name}</h3>
+              <p class="text-gray-600 mb-4">${exercise.description}</p>
+              <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-[#3200a8] text-white rounded-full text-sm">${exercise.difficulty}</span>
+                  <span class="px-3 py-1 bg-gray-200 rounded-full text-sm">${exercise.equipment}</span>
+              </div>
+          `;
+          container.appendChild(card);
+      });
+
+      // Scroll to the exercise section
+      document.getElementById('exercise-section').scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+
+        <section class="membership">
+          <div class="section__container membership__container">
+          <h2 class="section__header">MEMBERSHIP</h2>
+          <div class="membership__grid">
+            <div class="membership__card">
+              <h4>STANDARD</h4>
+              <ul>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Gym floor access and standard equipment.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Group fitness classes: yoga, Zumba, Pilates.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Complimentary fitness consultations.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Locker room and showers.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Nutritional guidance and snacks.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Member discounts on merchandise.
+                </li>
+              </ul>
+              <h3><sup>₹</sup>150/month</span></h3>
+             </div>
+            <div class="membership__card">
+              <h4>PROFESSIONAL</h4>
+              <ul>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Standard Membership facilities included.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Priority booking for personal training.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Access to advanced equipment.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Complimentary fitness consultations.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Exclusive member events and workshops.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Discounts on additional services.
+                </li>
+              </ul>
+              <h3><sup>₹</sup>250/month</span></h3>
+            </div>
+            <div class="membership__card">
+              <h4>ULTIMATE</h4>
+              <ul>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Standard and Professional facilities included.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Unlimited access to premium amenities.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Reserved parking or valet service.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Complimentary premium fitness classes.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Customized workout plans.
+                </li>
+                <li>
+                  <span><i class="ri-check-line"></i></span>
+                  Priority access to guest passes and events.
+                </li>
+              </ul>
+              <h3><sup>₹</sup>400/month</span></h3>
+
+            </div>
+          </div>
+          </div>
+        </section>
+
+        <section class="section__container client__container" id="client">
+          <h2 class="section__header">OUR TESTIMONIALS</h2>
+          <!-- Slider main container -->
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide">
+                <div class="client__card">
+                  <img src="images/client-1.jpg" alt="client">
+                  <div><i class="ri-double-quotes-r"></i></div>
+                  <p>
+                    I've been a member at EZ Gym for over a year now, and I
+                    couldn't be happier with my experience. The range of classes
+                    offered here is impressive - from high-energy cardio sessions to
+                    relaxing yoga classes, there's something for everyone.
+                  </p>
+                  <h4>Arti</h4>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="client__card">
+                  <img src="images/client-2.jpg" alt="client">
+                  <div><i class="ri-double-quotes-r"></i></div>
+                  <p>
+                    The classes are always well-planned and engaging, and the
+                    instructors do an excellent job of keeping us motivated
+                    throughout. I'm so grateful to have found such a supportive and
+                    inclusive gym.
+                  </p>
+                  <h4>Michael </h4>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="client__card">
+                  <img src="images/client-3.jpg" alt="client">
+                  <div><i class="ri-double-quotes-r"></i></div>
+                  <p>
+                    I've tried many gyms in the past, but none of them compare to
+                    EZ Gym. From the moment I walked through the doors, I felt
+                    welcomed and supported by the staff and fellow members alike.
+                  </p>
+                  <h4>Emily </h4>
+                </div>
+              </div>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
+
+       
+        <section class="section__container bmi__container">
+            
+            <div class="wrapper">
+            <h2 class="bmi__header">BMI CALCULATOR</h2>
+            <p>Height in CM:
+                <input type="text" id="height"><br><span id="height_error"></span>
+            </p>
+    
+            <p>Weight in KG:
+                <input type="text" id="weight"><br><span id="weight_error"></span>
+            </p>
+    
+            <button class="btn" id="btn">Calculate</button>
+            <p id="output"></p>
+          </div>
+        </section>
+
+        <footer class="footer" id="contact">
+          <div class="section__container footer__container">
+            <div class="footer__col">
+              <div class="footer__logo">
+                <a href="#"><img src="images/logo.png" alt="logo"></a>
+              </div>
+              <p>
+                Welcome to EZ Gym, where we believe that every journey to
+                fitness is unique and empowering.
+              </p>
+              <ul class="footer__links">
+                <li>
+                  <a href="#">
+                    <span><i class="ri-map-pin-2-fill"></i></span>
+                    123 Main Street<br>VIT Bhopal University
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <span><i class="ri-phone-fill"></i></span>
+                    +91 7781003920
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <span><i class="ri-mail-fill"></i></span>
+                    info@EzGym.com
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h4>GALLERY</h4>
+              <div class="gallery__grid">
+                <img src="images/gallery-1.jpg" alt="gallery">
+                <img src="images/gallery-2.jpg" alt="gallery">
+                <img src="images/gallery-3.jpg" alt="gallery">
+                <img src="images/gallery-4.jpg" alt="gallery">
+                <img src="images/gallery-5.jpg" alt="gallery">
+                <img src="images/gallery-6.jpg" alt="gallery">
+                <img src="images/gallery-7.jpg" alt="gallery">
+                <img src="images/gallery-8.jpg" alt="gallery">
+                <img src="images/gallery-9.jpg" alt="gallery">
+              </div>
+            </div>
+            <div class="footer__col">
+              <h4>NEWSLETTER</h4>
+              <p>
+                Don't miss out on the latest news and offers - sign up today and
+                join our thriving fitness community!
+              </p>
+              <form onsubmit="sendEmail(); reset(); return false;">
+                <input type="text" id="name" placeholder="Enter Name">
+                <input type="text" id="email" placeholder="Enter Email">
+                <input type="text" id="phone" placeholder="Enter Phone no.">
+                <button type="submit" class="btn btn__primary">SEND</button>
+              </form>
+              <div class="footer__socials">
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="footer__bar">
+            Copyright © 2024 EZ Gym. All rights reserved.
+          </div>
+        </footer>
+       
+    
+        
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="js/swiper-bundle.min.js"></script>
+        <script src="js/smtp.js"></script>
+        <script src="js/jquery.min.js"></script>
+        <script src="js/main.js"></script>
+    
+
+</body></html>
